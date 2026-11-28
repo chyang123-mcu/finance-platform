@@ -1,0 +1,9 @@
+# 避免個資與帳務資料被上傳
+*.pdf
+*.xlsx
+*.csv
+帳務備份_*.json
+.env
+.claude/
+.DS_Store
+Thumbs.db

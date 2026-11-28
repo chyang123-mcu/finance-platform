@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>財務會計金流平台</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>財務會計金流平台</h1>
+    <span id="company"></span>
+    <nav>
+      <a href="#dashboard">財務儀表板</a>
+      <a href="#inventory">進銷存</a>
+      <a href="#cash">金流</a>
+      <a href="#invoice">發票辨識</a>
+      <a href="#journal">傳票帳簿</a>
+      <a href="#reports">財務報表</a>
+      <a href="#data">資料管理</a>
+    </nav>
+  </header>
+  <main id="view"></main>
+  <div id="toast" role="alert"></div>
+
+  <!-- 外部元件（固定版本）。離線時記帳與報表仍可使用，圖表與影像辨識停用。 -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.0/dist/tesseract.min.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/invoice.js"></script>
+  <script src="js/demo.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
